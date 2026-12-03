@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accordin - Sanfona</title>
+    <link rel="stylesheet" href="../bootstrap/modelo/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="accordion" id="accordionFaq">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+                        1.O que é Java?
+                    </button>
+                </h2>
+                <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="accordionFaq">
+                    <div class="accordion-body">Java é uma linguagem de programação orientada a objetos, utilizada para desenvolver diferentes tipos de aplicações, como sistemas desktop, aplicações web e aplicativos. Uma de suas principais características é a portabilidade, permitindo executar programas em diferentes sistemas operacionais por meio da JVM.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+                        2. O que são variáveis em Java?
+                    </button>
+                </h2>
+                <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+                    <div class="accordion-body">Variáveis são espaços na memória utilizados para armazenar informações durante a execução de um programa. Em Java, cada variável possui um tipo de dado, como int para números inteiros, double para números decimais e String para textos.</div>
+                </div>
+                <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+                        3. Qual é a diferença entre uma função e um procedimento em Java?
+                    </button>
+                </h2>
+                <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+                    <div class="accordion-body">Em Java, ambos são métodos utilizados para organizar e reutilizar códigos. A principal diferença é que um método com retorno utiliza um tipo de dado, como int ou double, para devolver um resultado através do return. Já um procedimento utiliza void, pois executa uma tarefa sem retornar um valor.</div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    <script src="../bimestre02-2026/trabalho03/js/bootstrap.bundle.min.js"></script>
+</body> 
+</html>
